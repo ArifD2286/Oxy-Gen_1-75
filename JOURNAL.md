@@ -12,3 +12,4 @@ I've done some research, so far here are the list of components that i will need
 Notes:
 - A 75% keyboard has 82 switches
 - The capacitors are for the rgb leds as the power could drop due to the quick switch in the colors, so the capacitors would compensate for the power drops when the leds need it
+-
