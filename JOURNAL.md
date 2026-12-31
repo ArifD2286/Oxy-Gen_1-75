@@ -4,6 +4,11 @@ github: " "
 Description: "My first attempt on making my own open-source wired, hot-swappable low profile 75% keyboard, powered by a Raspberry Pi Pico."
 Created_at: "2026-11-30"
 ---
+References:
+https://github.com/Aahil78/KB75
+https://keeb.hackclub.com/docs/pcb-design/
+https://www.melgeek.com/cdn/shop/files/O2_for_Mac_Wireless_Mechanical_Keyboard_7.jpg?v=1780458631&width=2048
+
 
 
 ### Dec 31 2026
