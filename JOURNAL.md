@@ -18,19 +18,13 @@ Notes:
 
 - Keyboard info:
   - Layout:
-    - R1: 15 keys, 13x1u + 2x1.5u = 16u
-    - R2: 15 keys, 14x1u + 1x2u = 16u
-    - R3: 15 keys, 13x1u + 2x1.5u = 16u
-    - R4: 14 keys, 12x1u + 1x1.75u + 1x2.25u = 16u
-    - R5: 14 keys, 12x1u + 1x1.75u + 1x2.25u = 16u
-    - R6:  keys, 6x1u + 3x1.25u + 1x6.25u = 16u
-  - Order:
-    - R1: 1.5u, 13x1u, 1.5u
-    - R2:
-    - R3:
-    - R4:
-    - R5:
-    - R6:
+    - R1: 15 keys; 13x1u + 2x1.5u = 16u           ; 1.5u, 13x1u, 1.5u
+    - R2: 15 keys; 14x1u + 1x2u = 16u             ; 13x1u, 2u, 1u
+    - R3: 15 keys; 13x1u + 2x1.5u = 16u           ; 1.5u, 12x1u, 1.5u, 1u
+    - R4: 14 keys; 12x1u + 1x1.75u + 1x2.25u = 16u; 1.75u, 11x1u, 2.25u, 1u
+    - R5: 14 keys; 12x1u + 1x1.75u + 1x2.25u = 16u; 2.25u, 10x1u, 1.75u, 2x1u
+    - R6: 10 keys; 6x1u + 3x1.25u + 1x6.25u = 16u ; 3x1u, 1.25u, 6.25u (spacebar), 2x1.25u, 3x1u
+
 
 
 ### Dec 31 2026

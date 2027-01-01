@@ -1394,16 +1394,52 @@
 		)
 	)
 	(junction
+		(at 26.67 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01e7b9f4-1c7b-4463-b226-33630cce26e6")
+	)
+	(junction
+		(at 90.17 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09fec554-5a54-4055-865c-ff78c820e416")
+	)
+	(junction
 		(at 140.97 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a40514e-ab8b-4ea4-90ad-d0012ec05a30")
 	)
 	(junction
+		(at 166.37 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d8cec14-2fc1-46e7-a2f1-7098d145bad8")
+	)
+	(junction
+		(at 52.07 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12ea0bdb-988a-4665-99af-d4000a3380d4")
+	)
+	(junction
 		(at 90.17 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2532b179-e6ee-4ed8-bcd3-bc901538be03")
+	)
+	(junction
+		(at 128.27 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d78b238-9b6f-41e5-9686-cccdb5aab7c7")
+	)
+	(junction
+		(at 191.77 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31e41c7c-03ac-4292-b5e5-8f3a625a1fa8")
 	)
 	(junction
 		(at 77.47 38.1)
@@ -1430,10 +1466,28 @@
 		(uuid "58549df5-ba96-4fd0-b3a1-e79171cc07be")
 	)
 	(junction
+		(at 77.47 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62ae1951-ee4c-4c84-9b54-bdf9fae14a1a")
+	)
+	(junction
 		(at 39.37 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "666d88c7-63a2-470c-ade1-a8104d52d3c5")
+	)
+	(junction
+		(at 204.47 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ef8de4b-4ef5-441d-8834-632fbafe89a3")
+	)
+	(junction
+		(at 115.57 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "739ade92-9f07-4092-8e46-49a39c8375f1")
 	)
 	(junction
 		(at 26.67 38.1)
@@ -1454,6 +1508,12 @@
 		(uuid "a89dc113-e7cf-441f-bf11-e202da6c80e2")
 	)
 	(junction
+		(at 179.07 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b408527e-13c2-4213-b7a1-855bae4ec2ad")
+	)
+	(junction
 		(at 166.37 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1466,10 +1526,34 @@
 		(uuid "bbe62d59-43be-4657-a4e8-ad89b2c2410d")
 	)
 	(junction
+		(at 39.37 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3e8025f-edc4-40ef-8605-4e4f5a026e15")
+	)
+	(junction
 		(at 153.67 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d622839b-b967-40ad-9602-0029b9ea4284")
+	)
+	(junction
+		(at 64.77 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e536806d-e0c5-437c-b7eb-98d53e806c31")
+	)
+	(junction
+		(at 140.97 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6557f37-b54c-4e62-83ab-bc83c09e61d4")
+	)
+	(junction
+		(at 102.87 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee508999-18d2-409a-9aca-493b23a7d834")
 	)
 	(junction
 		(at 102.87 38.1)
@@ -1483,6 +1567,32 @@
 		(color 0 0 0 0)
 		(uuid "f773d97a-4d65-4955-b49f-e2398e8de42a")
 	)
+	(junction
+		(at 153.67 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f93dc137-796e-4813-be30-801008045512")
+	)
+	(wire
+		(pts
+			(xy 77.47 44.45) (xy 77.47 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00ff3d9c-c6c1-4879-86d2-aaa301597ffc")
+	)
+	(wire
+		(pts
+			(xy 90.17 44.45) (xy 90.17 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "047ccea5-456c-4bdb-afe5-1ebdc87a4d28")
+	)
 	(wire
 		(pts
 			(xy 191.77 31.75) (xy 191.77 38.1)
@@ -1492,6 +1602,26 @@
 			(type default)
 		)
 		(uuid "05c16681-7a35-4bad-848b-d99672a652ff")
+	)
+	(wire
+		(pts
+			(xy 153.67 50.8) (xy 166.37 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a38977d-be0b-444e-b9a6-23e80c192ea5")
+	)
+	(wire
+		(pts
+			(xy 64.77 44.45) (xy 64.77 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a4e4e11-5599-40b5-a31d-1ec77460f572")
 	)
 	(wire
 		(pts
@@ -1525,6 +1655,56 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 44.45) (xy 26.67 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14d52017-08c5-41ec-8f2c-f9ce394cdf55")
+	)
+	(wire
+		(pts
+			(xy 19.05 50.8) (xy 26.67 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18fb4969-c67d-4c39-8724-9b4c2c544447")
+	)
+	(wire
+		(pts
+			(xy 204.47 44.45) (xy 204.47 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19ae449d-7af3-499d-b8cf-a1ee9032dade")
+	)
+	(wire
+		(pts
+			(xy 115.57 44.45) (xy 115.57 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26c43d46-aa53-4416-bffd-be66e0d75f67")
+	)
+	(wire
+		(pts
+			(xy 179.07 50.8) (xy 191.77 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e126965-e25b-4054-84cb-12e274e00a7c")
+	)
+	(wire
+		(pts
 			(xy 153.67 38.1) (xy 166.37 38.1)
 		)
 		(stroke
@@ -1532,6 +1712,16 @@
 			(type default)
 		)
 		(uuid "32e8d4e6-0075-484b-a880-943c61b2fdc1")
+	)
+	(wire
+		(pts
+			(xy 52.07 44.45) (xy 52.07 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34202e9d-65d8-4e97-b9fc-b9b01dd47fe5")
 	)
 	(wire
 		(pts
@@ -1552,6 +1742,16 @@
 			(type default)
 		)
 		(uuid "3eebf8fc-a6f6-4a92-b640-dc9bf54a8d40")
+	)
+	(wire
+		(pts
+			(xy 39.37 50.8) (xy 52.07 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a80d153-3b1d-4fac-9f3a-98601f4e8397")
 	)
 	(wire
 		(pts
@@ -1585,6 +1785,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 44.45) (xy 166.37 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b10d99d-b75e-4c3e-a93f-6cb9fc7d62d9")
+	)
+	(wire
+		(pts
 			(xy 102.87 31.75) (xy 102.87 38.1)
 		)
 		(stroke
@@ -1605,6 +1815,26 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 50.8) (xy 128.27 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6644fcca-2d95-446a-9dbf-d0417163fe83")
+	)
+	(wire
+		(pts
+			(xy 102.87 50.8) (xy 115.57 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "683193a2-4fd0-45cb-ae5a-fc6f158fa95c")
+	)
+	(wire
+		(pts
 			(xy 128.27 31.75) (xy 128.27 38.1)
 		)
 		(stroke
@@ -1612,6 +1842,16 @@
 			(type default)
 		)
 		(uuid "6dbd0bca-033a-4412-ab6e-949863003ffc")
+	)
+	(wire
+		(pts
+			(xy 77.47 50.8) (xy 90.17 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70a35c30-e335-4188-ab64-16c1297a08fa")
 	)
 	(wire
 		(pts
@@ -1655,6 +1895,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 50.8) (xy 153.67 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "792e44be-e948-4074-afe7-be80625aaaf9")
+	)
+	(wire
+		(pts
 			(xy 90.17 31.75) (xy 90.17 38.1)
 		)
 		(stroke
@@ -1662,6 +1912,26 @@
 			(type default)
 		)
 		(uuid "7ce19806-85dc-43de-9417-d964c1f4a276")
+	)
+	(wire
+		(pts
+			(xy 128.27 44.45) (xy 128.27 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9429793d-4a7d-43f0-b942-ccc8776ffb5b")
+	)
+	(wire
+		(pts
+			(xy 153.67 44.45) (xy 153.67 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98534b38-ba84-4f65-a8e7-512e47d78df7")
 	)
 	(wire
 		(pts
@@ -1682,6 +1952,16 @@
 			(type default)
 		)
 		(uuid "a6ad104d-c388-48a4-93ba-64a8b317b765")
+	)
+	(wire
+		(pts
+			(xy 52.07 50.8) (xy 64.77 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a82d422e-0f82-4cf5-9aff-20fc400aaae6")
 	)
 	(wire
 		(pts
@@ -1715,6 +1995,16 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 50.8) (xy 204.47 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b01f58f5-4039-4342-8558-b8ccddf6c68a")
+	)
+	(wire
+		(pts
 			(xy 179.07 31.75) (xy 179.07 38.1)
 		)
 		(stroke
@@ -1725,6 +2015,26 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 50.8) (xy 39.37 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7fb770c-f8f6-4f91-9dbb-871d55eb538e")
+	)
+	(wire
+		(pts
+			(xy 204.47 50.8) (xy 228.6 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba789e53-3b69-4a24-b84c-ce5bda3042ab")
+	)
+	(wire
+		(pts
 			(xy 204.47 31.75) (xy 204.47 38.1)
 		)
 		(stroke
@@ -1732,6 +2042,46 @@
 			(type default)
 		)
 		(uuid "bfaa8b12-75d8-4c76-a28a-829e80ecee47")
+	)
+	(wire
+		(pts
+			(xy 64.77 50.8) (xy 77.47 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c01201d8-f55f-4a94-a2d0-c42a39aabcba")
+	)
+	(wire
+		(pts
+			(xy 140.97 44.45) (xy 140.97 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2249ad7-02f3-40a2-b374-04545f4e65c7")
+	)
+	(wire
+		(pts
+			(xy 39.37 44.45) (xy 39.37 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb7ce5d7-8a6c-4049-9a8a-47011308238a")
+	)
+	(wire
+		(pts
+			(xy 128.27 50.8) (xy 140.97 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbf6f53d-df44-4a05-8569-b4270a1fd234")
 	)
 	(wire
 		(pts
@@ -1765,6 +2115,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 44.45) (xy 179.07 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc6543c0-76c3-412c-a9c7-198603bcdbef")
+	)
+	(wire
+		(pts
 			(xy 77.47 31.75) (xy 77.47 38.1)
 		)
 		(stroke
@@ -1785,6 +2145,36 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 50.8) (xy 102.87 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa5aa0c9-ce3e-4a43-a056-f9826efd3a1b")
+	)
+	(wire
+		(pts
+			(xy 191.77 44.45) (xy 191.77 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb84571b-6a33-4699-8c96-1979ccabd214")
+	)
+	(wire
+		(pts
+			(xy 166.37 50.8) (xy 179.07 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdbce3e0-95a6-41ca-bf5e-1ea11d3280ff")
+	)
+	(wire
+		(pts
 			(xy 64.77 31.75) (xy 64.77 38.1)
 		)
 		(stroke
@@ -1792,6 +2182,16 @@
 			(type default)
 		)
 		(uuid "fea7adac-5315-4d1b-b091-e291c2640131")
+	)
+	(wire
+		(pts
+			(xy 102.87 44.45) (xy 102.87 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff13712a-8488-4c36-97fc-e164bdc1a810")
 	)
 	(global_label "C4"
 		(shape input)
@@ -2507,7 +2907,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 184.15 82.55 0)
+		(at 196.85 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2518,7 +2918,7 @@
 		(fields_autoplaced yes)
 		(uuid "0492e2ea-a18b-4d80-8d9d-0bed4946d1d0")
 		(property "Reference" "SW73"
-			(at 184.15 74.93 0)
+			(at 196.85 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2528,7 +2928,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 184.15 77.47 0)
+			(at 196.85 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2538,7 +2938,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 184.15 77.47 0)
+			(at 196.85 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2549,7 +2949,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 77.47 0)
+			(at 196.85 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2560,7 +2960,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 184.15 82.55 0)
+			(at 196.85 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2587,7 +2987,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 146.05 82.55 0)
+		(at 158.75 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2598,7 +2998,7 @@
 		(fields_autoplaced yes)
 		(uuid "059b0eee-29c0-41f4-bc24-89b9a687babe")
 		(property "Reference" "SW70"
-			(at 146.05 74.93 0)
+			(at 158.75 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2608,7 +3008,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 146.05 77.47 0)
+			(at 158.75 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2618,7 +3018,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 146.05 77.47 0)
+			(at 158.75 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2629,7 +3029,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 77.47 0)
+			(at 158.75 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2640,7 +3040,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 146.05 82.55 0)
+			(at 158.75 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3115,7 +3515,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 120.65 82.55 0)
+		(at 133.35 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3126,7 +3526,7 @@
 		(fields_autoplaced yes)
 		(uuid "0cc7cfbf-d700-4e76-b1d9-aa0dc1ddfd68")
 		(property "Reference" "SW68"
-			(at 120.65 74.93 0)
+			(at 133.35 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3136,7 +3536,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 120.65 77.47 0)
+			(at 133.35 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3146,7 +3546,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 120.65 77.47 0)
+			(at 133.35 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3157,7 +3557,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 77.47 0)
+			(at 133.35 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3168,7 +3568,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 120.65 82.55 0)
+			(at 133.35 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3507,7 +3907,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 100.33 86.36 90)
+		(at 113.03 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3518,7 +3918,7 @@
 		(fields_autoplaced yes)
 		(uuid "14044385-0551-47ad-91be-48de52fc5fa3")
 		(property "Reference" "D66"
-			(at 102.87 85.0899 90)
+			(at 115.57 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3529,7 +3929,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 102.87 87.6299 90)
+			(at 115.57 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3540,7 +3940,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 86.36 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3551,7 +3951,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 86.36 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3562,7 +3962,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 100.33 86.36 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3573,7 +3973,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 100.33 86.36 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3584,7 +3984,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 100.33 86.36 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4083,7 +4483,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 82.55 82.55 0)
+		(at 95.25 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4094,7 +4494,7 @@
 		(fields_autoplaced yes)
 		(uuid "1773ec1d-dc4c-4fd8-8778-7c63a5fa5df7")
 		(property "Reference" "SW65"
-			(at 82.55 74.93 0)
+			(at 95.25 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4104,7 +4504,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 82.55 77.47 0)
+			(at 95.25 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4114,7 +4514,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 82.55 77.47 0)
+			(at 95.25 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4125,7 +4525,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 77.47 0)
+			(at 95.25 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4136,7 +4536,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 82.55 82.55 0)
+			(at 95.25 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4163,7 +4563,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 189.23 86.36 90)
+		(at 201.93 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4174,7 +4574,7 @@
 		(fields_autoplaced yes)
 		(uuid "181fe56d-0b9f-4239-ba86-71af822c8a1f")
 		(property "Reference" "D73"
-			(at 191.77 85.0899 90)
+			(at 204.47 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4185,7 +4585,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 191.77 87.6299 90)
+			(at 204.47 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4196,7 +4596,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 86.36 0)
+			(at 201.93 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4207,7 +4607,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 86.36 0)
+			(at 201.93 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4218,7 +4618,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 189.23 86.36 0)
+			(at 201.93 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4229,7 +4629,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 189.23 86.36 0)
+			(at 201.93 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4240,7 +4640,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 189.23 86.36 0)
+			(at 201.93 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4659,7 +5059,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 62.23 86.36 90)
+		(at 74.93 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4670,7 +5070,7 @@
 		(fields_autoplaced yes)
 		(uuid "24e8a280-d816-437a-917c-68192ad750de")
 		(property "Reference" "D63"
-			(at 64.77 85.0899 90)
+			(at 77.47 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4681,7 +5081,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 64.77 87.6299 90)
+			(at 77.47 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4692,7 +5092,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 86.36 0)
+			(at 74.93 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4703,7 +5103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 86.36 0)
+			(at 74.93 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4714,7 +5114,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 62.23 86.36 0)
+			(at 74.93 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4725,7 +5125,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 62.23 86.36 0)
+			(at 74.93 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4736,7 +5136,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 62.23 86.36 0)
+			(at 74.93 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5107,7 +5507,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 163.83 86.36 90)
+		(at 176.53 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5118,7 +5518,7 @@
 		(fields_autoplaced yes)
 		(uuid "2b769812-32f8-4aa7-8acd-089abeba29fc")
 		(property "Reference" "D71"
-			(at 166.37 85.0899 90)
+			(at 179.07 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5129,7 +5529,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 166.37 87.6299 90)
+			(at 179.07 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5140,7 +5540,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 86.36 0)
+			(at 176.53 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5151,7 +5551,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 86.36 0)
+			(at 176.53 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5162,7 +5562,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 163.83 86.36 0)
+			(at 176.53 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5173,7 +5573,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 163.83 86.36 0)
+			(at 176.53 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5184,7 +5584,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 163.83 86.36 0)
+			(at 176.53 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5308,86 +5708,6 @@
 			(project "Oxy Gen_1 75"
 				(path "/5ee172df-28b7-4dfb-9e57-548f7c6d8b9f"
 					(reference "D45")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 196.85 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2c84e48a-221b-4f0a-b145-775856e699d9")
-		(property "Reference" "SW74"
-			(at 196.85 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 196.85 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 196.85 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 196.85 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 196.85 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1138cb58-2ec0-40a4-ae2f-2bba3af028c8")
-		)
-		(pin "2"
-			(uuid "55ce5f4e-9902-4750-9fbb-8cbed8d9b26e")
-		)
-		(instances
-			(project "Oxy Gen_1 75"
-				(path "/5ee172df-28b7-4dfb-9e57-548f7c6d8b9f"
-					(reference "SW74")
 					(unit 1)
 				)
 			)
@@ -6585,7 +6905,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.50u"
+		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.75u"
 			(at 31.75 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7297,7 +7617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.50u"
+		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 209.55 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7347,7 +7667,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 74.93 86.36 90)
+		(at 87.63 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7358,110 +7678,6 @@
 		(fields_autoplaced yes)
 		(uuid "59d53651-645f-40ec-a2d9-f7cd9cdbef8d")
 		(property "Reference" "D64"
-			(at 77.47 85.0899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 77.47 87.6299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 74.93 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 74.93 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 74.93 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b4916027-c7c0-4144-9e15-b24ec4bba2d8")
-		)
-		(pin "2"
-			(uuid "a0819038-17c0-45fb-b23f-43ab32d336c7")
-		)
-		(instances
-			(project "Oxy Gen_1 75"
-				(path "/5ee172df-28b7-4dfb-9e57-548f7c6d8b9f"
-					(reference "D64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 87.63 86.36 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5cb82ee1-4690-42af-a199-7f7d345b95da")
-		(property "Reference" "D65"
 			(at 90.17 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7539,6 +7755,110 @@
 			)
 		)
 		(pin "1"
+			(uuid "b4916027-c7c0-4144-9e15-b24ec4bba2d8")
+		)
+		(pin "2"
+			(uuid "a0819038-17c0-45fb-b23f-43ab32d336c7")
+		)
+		(instances
+			(project "Oxy Gen_1 75"
+				(path "/5ee172df-28b7-4dfb-9e57-548f7c6d8b9f"
+					(reference "D64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 100.33 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5cb82ee1-4690-42af-a199-7f7d345b95da")
+		(property "Reference" "D65"
+			(at 102.87 85.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 102.87 87.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 100.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 100.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 100.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
 			(uuid "b8381075-01f7-4aa9-83cf-420f8c30e3e2")
 		)
 		(pin "2"
@@ -7555,7 +7875,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 133.35 82.55 0)
+		(at 146.05 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7566,7 +7886,7 @@
 		(fields_autoplaced yes)
 		(uuid "5e5b3b6e-20e8-4fe6-a80b-33cdf15fcc8c")
 		(property "Reference" "SW69"
-			(at 133.35 74.93 0)
+			(at 146.05 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7576,7 +7896,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 133.35 77.47 0)
+			(at 146.05 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7586,7 +7906,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 133.35 77.47 0)
+			(at 146.05 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7597,7 +7917,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 77.47 0)
+			(at 146.05 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7608,7 +7928,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 133.35 82.55 0)
+			(at 146.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7739,7 +8059,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 209.55 69.85 0)
+		(at 31.75 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7750,7 +8070,7 @@
 		(fields_autoplaced yes)
 		(uuid "6868c342-e1aa-4a13-b003-3e20ae135e8e")
 		(property "Reference" "SW60"
-			(at 209.55 62.23 0)
+			(at 31.75 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7760,7 +8080,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 209.55 64.77 0)
+			(at 31.75 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7770,7 +8090,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.50u"
-			(at 209.55 64.77 0)
+			(at 31.75 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7781,7 +8101,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 64.77 0)
+			(at 31.75 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7792,7 +8112,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 209.55 69.85 0)
+			(at 31.75 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8187,7 +8507,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 113.03 86.36 90)
+		(at 125.73 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8198,7 +8518,7 @@
 		(fields_autoplaced yes)
 		(uuid "6e4d7933-26d1-4142-96ac-9a221d511069")
 		(property "Reference" "D67"
-			(at 115.57 85.0899 90)
+			(at 128.27 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8209,7 +8529,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 115.57 87.6299 90)
+			(at 128.27 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8220,7 +8540,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 86.36 0)
+			(at 125.73 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8231,7 +8551,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 86.36 0)
+			(at 125.73 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8242,7 +8562,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 113.03 86.36 0)
+			(at 125.73 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8253,7 +8573,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 113.03 86.36 0)
+			(at 125.73 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8264,7 +8584,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 113.03 86.36 0)
+			(at 125.73 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8505,7 +8825,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
+		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_2.25u"
 			(at 184.15 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8659,111 +8979,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 201.93 86.36 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "75a0c471-1ba3-4760-b1f8-39c1cf7dd918")
-		(property "Reference" "D74"
-			(at 204.47 85.0899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 204.47 87.6299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 201.93 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 201.93 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 201.93 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 201.93 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cbd43c91-9539-4561-9ef4-4f5c17198fc9")
-		)
-		(pin "2"
-			(uuid "c1c58659-4623-4952-8c14-43a6bdc49cea")
-		)
-		(instances
-			(project "Oxy Gen_1 75"
-				(path "/5ee172df-28b7-4dfb-9e57-548f7c6d8b9f"
-					(reference "D74")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 125.73 86.36 90)
+		(at 138.43 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8774,7 +8990,7 @@
 		(fields_autoplaced yes)
 		(uuid "76a174b6-d7cc-41ec-8f1f-f571f1b7e194")
 		(property "Reference" "D68"
-			(at 128.27 85.0899 90)
+			(at 140.97 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8785,7 +9001,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 128.27 87.6299 90)
+			(at 140.97 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8796,7 +9012,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 86.36 0)
+			(at 138.43 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8807,7 +9023,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 86.36 0)
+			(at 138.43 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8818,7 +9034,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 125.73 86.36 0)
+			(at 138.43 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8829,7 +9045,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 125.73 86.36 0)
+			(at 138.43 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8840,7 +9056,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 125.73 86.36 0)
+			(at 138.43 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8897,7 +9113,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
+		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.50u"
 			(at 196.85 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -9081,7 +9297,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.50u"
+		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 31.75 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -9867,7 +10083,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 69.85 82.55 0)
+		(at 82.55 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9878,7 +10094,7 @@
 		(fields_autoplaced yes)
 		(uuid "8b0ebd64-dc7e-467c-8577-dd660a7b9d2d")
 		(property "Reference" "SW64"
-			(at 69.85 74.93 0)
+			(at 82.55 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9888,7 +10104,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 69.85 77.47 0)
+			(at 82.55 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9898,7 +10114,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 69.85 77.47 0)
+			(at 82.55 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9909,7 +10125,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 77.47 0)
+			(at 82.55 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9920,7 +10136,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 69.85 82.55 0)
+			(at 82.55 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10315,7 +10531,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 31.75 82.55 0)
+		(at 44.45 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10326,7 +10542,7 @@
 		(fields_autoplaced yes)
 		(uuid "956807ba-e8b3-497b-ae43-9fbc1a17ff99")
 		(property "Reference" "SW61"
-			(at 31.75 74.93 0)
+			(at 44.45 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10336,7 +10552,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 31.75 77.47 0)
+			(at 44.45 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10346,7 +10562,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.50u"
-			(at 31.75 77.47 0)
+			(at 44.45 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10357,7 +10573,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 77.47 0)
+			(at 44.45 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10368,7 +10584,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 31.75 82.55 0)
+			(at 44.45 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10890,86 +11106,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 209.55 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9f11c7df-dee3-4013-aa86-84a9c76e5513")
-		(property "Reference" "SW75"
-			(at 209.55 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 209.55 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.50u"
-			(at 209.55 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 209.55 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0d777b56-a707-48f6-a975-990dd3dfb824")
-		)
-		(pin "2"
-			(uuid "a365ea46-5f5d-47a9-b697-6dcad0736dd6")
-		)
-		(instances
-			(project "Oxy Gen_1 75"
-				(path "/5ee172df-28b7-4dfb-9e57-548f7c6d8b9f"
-					(reference "SW75")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D")
 		(at 189.23 48.26 90)
 		(unit 1)
@@ -11419,7 +11555,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 214.63 73.66 90)
+		(at 36.83 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11430,7 +11566,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6511a01-8f2e-46f0-81b6-f914563cd5de")
 		(property "Reference" "D60"
-			(at 217.17 72.3899 90)
+			(at 39.37 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11441,7 +11577,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 217.17 74.9299 90)
+			(at 39.37 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11452,7 +11588,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 73.66 0)
+			(at 36.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11463,7 +11599,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 73.66 0)
+			(at 36.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11474,7 +11610,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 214.63 73.66 0)
+			(at 36.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11485,7 +11621,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 214.63 73.66 0)
+			(at 36.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11496,7 +11632,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 214.63 73.66 0)
+			(at 36.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11891,7 +12027,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 171.45 82.55 0)
+		(at 184.15 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11902,7 +12038,7 @@
 		(fields_autoplaced yes)
 		(uuid "b18cd701-766b-4bda-8f2e-aad6e8ec347d")
 		(property "Reference" "SW72"
-			(at 171.45 74.93 0)
+			(at 184.15 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11912,7 +12048,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 171.45 77.47 0)
+			(at 184.15 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11922,7 +12058,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 171.45 77.47 0)
+			(at 184.15 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11933,7 +12069,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 77.47 0)
+			(at 184.15 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11944,7 +12080,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 171.45 82.55 0)
+			(at 184.15 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11971,7 +12107,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 176.53 86.36 90)
+		(at 189.23 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11982,7 +12118,7 @@
 		(fields_autoplaced yes)
 		(uuid "b4789720-a21f-4e7d-a868-225f2c9f959f")
 		(property "Reference" "D72"
-			(at 179.07 85.0899 90)
+			(at 191.77 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11993,7 +12129,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 179.07 87.6299 90)
+			(at 191.77 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12004,7 +12140,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 86.36 0)
+			(at 189.23 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12015,7 +12151,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 86.36 0)
+			(at 189.23 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12026,7 +12162,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 176.53 86.36 0)
+			(at 189.23 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12037,7 +12173,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 176.53 86.36 0)
+			(at 189.23 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12048,7 +12184,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 176.53 86.36 0)
+			(at 189.23 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12179,7 +12315,7 @@
 	)
 	(symbol
 		(lib_id "MCU_Module_RaspberryPi_Pico:RaspberryPi_Pico")
-		(at 261.62 129.54 0)
+		(at 259.08 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12190,7 +12326,7 @@
 		(fields_autoplaced yes)
 		(uuid "b86bc4be-fc34-443b-8278-06618c7a6275")
 		(property "Reference" "A1"
-			(at 263.7633 166.37 0)
+			(at 261.2233 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12201,7 +12337,7 @@
 			)
 		)
 		(property "Value" "RaspberryPi_Pico"
-			(at 263.7633 168.91 0)
+			(at 261.2233 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12212,7 +12348,7 @@
 			)
 		)
 		(property "Footprint" "Module_RaspberryPi_Pico:RaspberryPi_Pico_Common"
-			(at 261.62 179.07 0)
+			(at 259.08 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12223,7 +12359,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf"
-			(at 261.62 181.61 0)
+			(at 259.08 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12234,7 +12370,7 @@
 			)
 		)
 		(property "Description" "Versatile and inexpensive microcontroller module powered by RP2040 dual-core Arm Cortex-M0+ processor up to 133 MHz, 264kB SRAM, 2MB QSPI flash"
-			(at 261.62 184.15 0)
+			(at 259.08 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12742,112 +12878,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 214.63 86.36 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "be3b83f7-9aa2-4f64-a251-69f391b95bc7")
-		(property "Reference" "D75"
-			(at 217.17 85.0899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 217.17 87.6299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 214.63 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 214.63 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 214.63 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6612ad0b-50e3-4110-ab1a-f3b17559e65e")
-		)
-		(pin "2"
-			(uuid "3ea78b4f-ee2e-4807-bac7-8f09a2c7ac1c")
-		)
-		(instances
-			(project "Oxy Gen_1 75"
-				(path "/5ee172df-28b7-4dfb-9e57-548f7c6d8b9f"
-					(reference "D75")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 107.95 82.55 0)
+		(at 120.65 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12858,7 +12890,7 @@
 		(fields_autoplaced yes)
 		(uuid "c02eb994-ff26-4faa-b1ba-b06eb29d5175")
 		(property "Reference" "SW67"
-			(at 107.95 74.93 0)
+			(at 120.65 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12868,7 +12900,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 107.95 77.47 0)
+			(at 120.65 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12878,7 +12910,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 107.95 77.47 0)
+			(at 120.65 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12889,7 +12921,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 77.47 0)
+			(at 120.65 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12900,7 +12932,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 107.95 82.55 0)
+			(at 120.65 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12927,7 +12959,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 57.15 82.55 0)
+		(at 69.85 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12938,7 +12970,7 @@
 		(fields_autoplaced yes)
 		(uuid "c1a5fcdb-f3b9-495f-9d7c-c7977d46a489")
 		(property "Reference" "SW63"
-			(at 57.15 74.93 0)
+			(at 69.85 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12948,7 +12980,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 57.15 77.47 0)
+			(at 69.85 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12958,7 +12990,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 57.15 77.47 0)
+			(at 69.85 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12969,7 +13001,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 77.47 0)
+			(at 69.85 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12980,7 +13012,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 57.15 82.55 0)
+			(at 69.85 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13087,7 +13119,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 36.83 86.36 90)
+		(at 49.53 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13098,110 +13130,6 @@
 		(fields_autoplaced yes)
 		(uuid "c3ce2b9f-1bdc-4920-8964-2ed3b24e52a8")
 		(property "Reference" "D61"
-			(at 39.37 85.0899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 39.37 87.6299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 36.83 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 36.83 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 36.83 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 36.83 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8722f815-bfb0-4ba4-9179-6691c87e9186")
-		)
-		(pin "2"
-			(uuid "4c6afd2c-0065-465d-88f8-4f53fa9c325a")
-		)
-		(instances
-			(project "Oxy Gen_1 75"
-				(path "/5ee172df-28b7-4dfb-9e57-548f7c6d8b9f"
-					(reference "D61")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 49.53 86.36 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c56642fd-2213-45d0-a349-7d741456b304")
-		(property "Reference" "D62"
 			(at 52.07 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13269,6 +13197,110 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 49.53 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8722f815-bfb0-4ba4-9179-6691c87e9186")
+		)
+		(pin "2"
+			(uuid "4c6afd2c-0065-465d-88f8-4f53fa9c325a")
+		)
+		(instances
+			(project "Oxy Gen_1 75"
+				(path "/5ee172df-28b7-4dfb-9e57-548f7c6d8b9f"
+					(reference "D61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 62.23 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c56642fd-2213-45d0-a349-7d741456b304")
+		(property "Reference" "D62"
+			(at 64.77 85.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 64.77 87.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 62.23 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 62.23 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 62.23 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13375,7 +13407,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 151.13 86.36 90)
+		(at 163.83 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13386,7 +13418,7 @@
 		(fields_autoplaced yes)
 		(uuid "c8b09782-7c1b-427c-8f0c-1ff2d79ed3ee")
 		(property "Reference" "D70"
-			(at 153.67 85.0899 90)
+			(at 166.37 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13397,7 +13429,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 153.67 87.6299 90)
+			(at 166.37 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13408,7 +13440,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 86.36 0)
+			(at 163.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13419,7 +13451,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 86.36 0)
+			(at 163.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13430,7 +13462,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 151.13 86.36 0)
+			(at 163.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13441,7 +13473,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 151.13 86.36 0)
+			(at 163.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13452,7 +13484,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 151.13 86.36 0)
+			(at 163.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13669,7 +13701,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
+		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.50u"
 			(at 196.85 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13829,7 +13861,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.50u"
+		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 209.55 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -14191,7 +14223,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 158.75 82.55 0)
+		(at 171.45 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14202,7 +14234,7 @@
 		(fields_autoplaced yes)
 		(uuid "dd4ad7c1-5c5e-4105-aa6d-beac3e81c6da")
 		(property "Reference" "SW71"
-			(at 158.75 74.93 0)
+			(at 171.45 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14212,7 +14244,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 158.75 77.47 0)
+			(at 171.45 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14222,7 +14254,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 158.75 77.47 0)
+			(at 171.45 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14233,7 +14265,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 77.47 0)
+			(at 171.45 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14244,7 +14276,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 158.75 82.55 0)
+			(at 171.45 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14903,7 +14935,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 138.43 86.36 90)
+		(at 151.13 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14914,7 +14946,7 @@
 		(fields_autoplaced yes)
 		(uuid "ec271fd0-1a4c-4d07-9474-84a1c696ce0d")
 		(property "Reference" "D69"
-			(at 140.97 85.0899 90)
+			(at 153.67 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14925,7 +14957,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 140.97 87.6299 90)
+			(at 153.67 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14936,7 +14968,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 138.43 86.36 0)
+			(at 151.13 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14947,7 +14979,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 86.36 0)
+			(at 151.13 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14958,7 +14990,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 138.43 86.36 0)
+			(at 151.13 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14969,7 +15001,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 138.43 86.36 0)
+			(at 151.13 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14980,7 +15012,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 138.43 86.36 0)
+			(at 151.13 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15295,7 +15327,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 44.45 82.55 0)
+		(at 57.15 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15306,7 +15338,7 @@
 		(fields_autoplaced yes)
 		(uuid "f0fdc4e3-ac29-44d1-9d82-676ad7ecd6ae")
 		(property "Reference" "SW62"
-			(at 44.45 74.93 0)
+			(at 57.15 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15316,7 +15348,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 44.45 77.47 0)
+			(at 57.15 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15326,7 +15358,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 44.45 77.47 0)
+			(at 57.15 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15337,7 +15369,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 77.47 0)
+			(at 57.15 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15348,7 +15380,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 44.45 82.55 0)
+			(at 57.15 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16135,7 +16167,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 95.25 82.55 0)
+		(at 107.95 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16146,7 +16178,7 @@
 		(fields_autoplaced yes)
 		(uuid "faaa3983-6d70-496c-9472-1bc53328de31")
 		(property "Reference" "SW66"
-			(at 95.25 74.93 0)
+			(at 107.95 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16156,7 +16188,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 95.25 77.47 0)
+			(at 107.95 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16166,7 +16198,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V2_1.00u"
-			(at 95.25 77.47 0)
+			(at 107.95 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16177,7 +16209,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 77.47 0)
+			(at 107.95 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16188,7 +16220,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 95.25 82.55 0)
+			(at 107.95 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
